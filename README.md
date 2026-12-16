@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/piyushrj9260-glitch/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/piyushrj9260-glitch/DSA/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/piyushrj9260-glitch/DSA/tree/master/0645-set-mismatch) |
+| [0706-design-hashmap](https://github.com/piyushrj9260-glitch/DSA/tree/master/0706-design-hashmap) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/piyushrj9260-glitch/DSA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0904-fruit-into-baskets](https://github.com/piyushrj9260-glitch/DSA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/piyushrj9260-glitch/DSA/tree/master/0930-binary-subarrays-with-sum) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/piyushrj9260-glitch/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/piyushrj9260-glitch/DSA/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/piyushrj9260-glitch/DSA/tree/master/0704-binary-search) |
+| [0706-design-hashmap](https://github.com/piyushrj9260-glitch/DSA/tree/master/0706-design-hashmap) |
 | [0735-asteroid-collision](https://github.com/piyushrj9260-glitch/DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/piyushrj9260-glitch/DSA/tree/master/0739-daily-temperatures) |
 | [0766-toeplitz-matrix](https://github.com/piyushrj9260-glitch/DSA/tree/master/0766-toeplitz-matrix) |
@@ -1145,6 +1147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/piyushrj9260-glitch/DSA/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/piyushrj9260-glitch/DSA/tree/master/0328-odd-even-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/piyushrj9260-glitch/DSA/tree/master/0445-add-two-numbers-ii) |
+| [0706-design-hashmap](https://github.com/piyushrj9260-glitch/DSA/tree/master/0706-design-hashmap) |
 | [0876-middle-of-the-linked-list](https://github.com/piyushrj9260-glitch/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/piyushrj9260-glitch/DSA/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/piyushrj9260-glitch/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -1190,6 +1193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/piyushrj9260-glitch/DSA/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/piyushrj9260-glitch/DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0449-serialize-and-deserialize-bst](https://github.com/piyushrj9260-glitch/DSA/tree/master/0449-serialize-and-deserialize-bst) |
+| [0706-design-hashmap](https://github.com/piyushrj9260-glitch/DSA/tree/master/0706-design-hashmap) |
 | [0901-online-stock-span](https://github.com/piyushrj9260-glitch/DSA/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/piyushrj9260-glitch/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/piyushrj9260-glitch/DSA/tree/master/1357-apply-discount-every-n-orders) |
@@ -1385,6 +1389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Function
 |  |
 | ------- |
+| [0706-design-hashmap](https://github.com/piyushrj9260-glitch/DSA/tree/master/0706-design-hashmap) |
 | [3934-smallest-unique-subarray](https://github.com/piyushrj9260-glitch/DSA/tree/master/3934-smallest-unique-subarray) |
 ## Least Common Multiple
 |  |
